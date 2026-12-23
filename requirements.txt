@@ -1,4 +1,4 @@
-# Dependencies for running Task2_HousePrice.ipynb
+# Dependencies for running AI_ML_Task2_Model_Comparison.ipynb
 # Python 3.10+ recommended
 numpy>=1.24
 pandas>=2.0
