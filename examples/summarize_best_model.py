@@ -5,11 +5,11 @@ by R2 (highest first), and prints the best model together with how far
 ahead of the runner-up it is.  Only the standard library is used, so the
 script runs even before the notebook dependencies are installed:
 
-    python examples/best_model_summary.py
-    python examples/best_model_summary.py path/to/model_comparison.csv
+    python examples/summarize_best_model.py
+    python examples/summarize_best_model.py path/to/model_comparison.csv
 
 Metric values in the CSV are in the California Housing target units
-(hundreds of thousands of dollars), so an MAE of 0.3090 is about $30,900.
+(hundreds of thousands of dollars), so an MAE of 0.2929 is about $29,290.
 """
 
 from __future__ import annotations
