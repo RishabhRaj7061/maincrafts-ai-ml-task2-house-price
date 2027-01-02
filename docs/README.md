@@ -4,18 +4,20 @@ Guides for the House Price Prediction model-comparison project. Start with the r
 
 ## Start here
 
-- [Setup](SETUP.md) - environment and dependency installation
-- [Usage](USAGE.md) - how to run the notebook and scripts
-- [Data](DATA.md) - dataset notes and target definition
+- [Reproducibility](REPRODUCIBILITY.md) - environment, dependencies, and how to rerun the notebook
+- [Data dictionary](DATA_DICTIONARY.md) - dataset columns and the SalePrice target
+- [Methodology](METHODOLOGY.md) - cleaning, feature engineering, and validation approach
 
 ## Modelling
 
-- [Features](FEATURES.md) - feature engineering and preprocessing
-- [Models](MODELS.md) - models compared in the notebook
+- [Model card](MODEL_CARD.md) - intended use, limitations, and best-model summary
 - [Results](RESULTS.md) - full model-comparison table; best model is Hist Gradient Boosting (RMSE 0.4422, R2 0.8508 on log SalePrice)
+- [Roadmap](ROADMAP.md) - planned follow-up work
 
-## More
+## Help
 
+- [FAQ](FAQ.md) - common questions
+- [Troubleshooting](TROUBLESHOOTING.md) - setup and notebook issues
 - [Guides](guides/) - longer walkthroughs
 - [Handbook](handbook/) - project handbook pages
 - [Notes](notes/) - working notes
