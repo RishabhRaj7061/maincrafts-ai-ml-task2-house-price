@@ -4,11 +4,22 @@
 
 California Housing (20,640 rows), 6 engineered features, Standard vs MinMax scaling, Linear/Ridge/Decision Tree/Random Forest/HistGradientBoosting compared on RMSE, MAE, R², 3-fold CV.
 
+## Problem statement
+
+Predict California house prices (median house value) from census features, and compare several regression models fairly on the same train/test split and cross-validation so the best model is chosen on evidence, not guesswork.
+
+## Approach
+
+- Data cleaning: checked missing values, duplicates, and target distribution before modelling.
+- Feature engineering: added 6 engineered features and compared StandardScaler vs MinMaxScaler where scaling matters.
+- Model comparison: Linear Regression, Ridge, Decision Tree, Random Forest, and Hist Gradient Boosting, scored with RMSE, MAE, R2, and 3-fold cross-validation.
+- Evaluation: inspected actual-vs-predicted, residuals, and feature importance charts for the best model.
+
 ## Best: Hist Gradient Boosting
 RMSE **0.4422** | MAE **0.2929** | R² **0.8508** (34.0% RMSE better than linear baseline)
 
 ## Files
-`AI_ML_Task2_Model_Comparison.ipynb` (notebook), `model_comparison.csv` (results), charts (`actual_vs_predicted.png`, `correlation_heatmap.png`, `feature_importance.png`, `model_comparison.png`, `residuals.png`), `docs/` (results and methodology notes), `examples/` (runnable examples), and `tests/` (unit tests).
+`AI_ML_Task2_Model_Comparison.ipynb` (notebook), `model_comparison.csv` (results), charts (`actual_vs_predicted.png`, `feature_importance.png`, `residuals.png`), `docs/` (results and methodology notes), `examples/` (runnable examples), and `tests/` (unit tests).
 
 ## Run
 ```bash
